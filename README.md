@@ -1,2 +1,33 @@
-# curiosity-to-data
-From Curiosity to Data — an independent research series exploring real-world questions through data analysis, visualization, and reproducible research.
+# From Curiosity to Data
+
+### A DATAINFAMOUS Research Series
+
+**From curiosity to evidence.** An independent research series exploring real-world questions through data analysis, visualization, and reproducible research.
+
+## Research episodes
+
+| Episode | Topic | Research |
+|---|---|---|
+| 001 | [Is Data Science Really New?](episodes/001-is-data-science-really-new/README.md) | [Data, notebooks and charts](https://github.com/DataInfamous/ngram-labor-market-analysis) |
+
+## Research principles
+
+- Evidence-based analysis and transparent methodology
+- Reproducible results and clear source attribution
+- Responsible interpretation and explicit limitations
+- Openness to feedback and methodological critique
+- Transparent use of AI as a learning and presentation aid
+
+## About
+
+Created by Benjamyn Wilson, a data science student and independent researcher. Each episode starts with a question and connects accessible educational content to the underlying technical research. Dedicated project repositories remain the source of record for datasets and notebooks.
+
+## Licensing
+
+See [licensing and attribution](LICENSING.md). Feedback and reproducibility checks are welcome.
+
+---
+
+**DATAINFAMOUS | FROM CURIOSITY TO DATA**
+
+[GitHub profile](https://github.com/DataInfamous)
