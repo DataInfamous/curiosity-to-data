@@ -4,6 +4,8 @@
 
 Companion code and data for the DataInfamous short video on Simpson's paradox. Everything here uses **simulated (made-up) data** built to match the video, so you can rerun every number yourself. This folder is the source of record for this episode's data and code.
 
+**Idea credit:** This episode was inspired by a LinkedIn post from Joachim Schork (Data Science Education & Consulting) sharing R code and commentary from Paul Julian on Simpson's paradox and mixed effects models. The point that a basic mixed model can blend the within-group and between-group slopes, and the within-between split that fixes it, build on their discussion.
+
 ![Pooled vs within-class slopes](figures/simpsons_paradox.png)
 
 ## The idea in one paragraph
