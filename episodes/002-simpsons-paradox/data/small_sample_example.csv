@@ -1,0 +1,13 @@
+student_id,course,study_hours,exam_score
+INT06,Intro,2.028,85.262
+INT08,Intro,2.78,88.746
+INT09,Intro,2.059,86.336
+COR04,Core,5.396,85.906
+COR09,Core,4.719,80.547
+COR11,Core,4.394,77.423
+ADV01,Advanced,5.857,69.196
+ADV09,Advanced,5.664,68.756
+ADV15,Advanced,7.617,74.293
+HON01,Honors,9.086,60.948
+HON13,Honors,9.363,63.535
+HON15,Honors,9.708,64.074
