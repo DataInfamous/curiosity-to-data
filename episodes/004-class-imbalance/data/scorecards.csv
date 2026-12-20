@@ -1,0 +1,3 @@
+,flagged,caught,false_alarms,missed,true_negatives,accuracy,recall,precision
+lazy model,0.0,0.0,0.0,20.0,980.0,0.98,0.0,
+real model,40.0,16.0,24.0,4.0,956.0,0.972,0.8,0.4

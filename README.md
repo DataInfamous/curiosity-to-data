@@ -10,6 +10,7 @@
 |---|---|---|
 | 001 | [Is Data Science Really New?](episodes/001-is-data-science-really-new/README.md) | [Data, notebooks and charts](https://github.com/DataInfamous/ngram-labor-market-analysis) |
 | 002 | [More Studying, Worse Grades? (Simpson's Paradox)](episodes/002-simpsons-paradox/README.md) | [Data, code and figures](episodes/002-simpsons-paradox) |
+| 004 | [98% Accurate, Catches Nobody (Class Imbalance)](episodes/004-class-imbalance/README.md) | [Data, code and figures](episodes/004-class-imbalance) |
 
 ## Research principles
 
