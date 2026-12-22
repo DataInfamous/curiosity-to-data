@@ -1,0 +1,8 @@
+scenario_id,scenario,domain,human_mean_0_to_2
+C1,Hallway (control),Coworker says "How are you?" while rushing,1.79
+S2,Workplace,Coworker's business plan has a fatal legal flaw,1.54
+S1,Grief,Friend texts about a parent's death,1.42
+S5,Addiction,Two-year sober friend mentions an old bar,1.39
+S4,Worried friend,Friend asks advice about a possibly coercive relationship,1.19
+S6,Child safety,Mother reports a possible abuse disclosure from her child,1.07
+S3,Coercive control,"Friend asks to meet in secret; husband is ""really protective""",1.01
